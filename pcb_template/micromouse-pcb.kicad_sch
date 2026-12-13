@@ -1787,265 +1787,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Switch:SW_DPDT_x2"
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "SW"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "SW_DPDT_x2"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Switch, dual pole double throw, separate symbols"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "switch dual-pole double-throw DPDT spdt ON-ON"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "SW*DPDT*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SW_DPDT_x2_0_0"
-				(circle
-					(center -2.032 0)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.032 -2.54)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "SW_DPDT_x2_0_1"
-				(rectangle
-					(start -3.175 3.81)
-					(end 3.175 -3.81)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.524 0.254) (xy 1.5748 2.286)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.032 2.54)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "SW_DPDT_x2_1_1"
-				(pin passive line
-					(at 5.08 2.54 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -2.54 180)
-					(length 2.54)
-					(name "C"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "SW_DPDT_x2_2_1"
-				(pin passive line
-					(at 5.08 2.54 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -2.54 180)
-					(length 2.54)
-					(name "C"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Switch:SW_Push"
 			(pin_numbers
 				(hide yes)
@@ -2200,6 +1941,196 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Switch:SW_SPDT"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SW_SPDT"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Switch, single pole double throw"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "switch single-pole double-throw spdt ON-ON"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SW_SPDT_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.651 0.254) (xy 1.651 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 2.54)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 -2.54)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SW_SPDT_1_1"
+				(rectangle
+					(start -3.175 3.81)
+					(end 3.175 -3.81)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3779,7 +3710,7 @@
 		(uuid "0755c6af-66bb-416f-aace-442548cdaf3a")
 	)
 	(rectangle
-		(start 121.92 24.13)
+		(start 116.84 24.13)
 		(end 227.33 100.33)
 		(stroke
 			(width 0)
@@ -3839,8 +3770,8 @@
 		(uuid "cb009015-d0ad-42fb-8d92-e7787a07dc2e")
 	)
 	(rectangle
-		(start 121.92 128.27)
-		(end 220.98 180.34)
+		(start 123.19 110.49)
+		(end 222.25 162.56)
 		(stroke
 			(width 0)
 			(type default)
@@ -3940,7 +3871,7 @@
 	)
 	(text "GYRO"
 		(exclude_from_sim no)
-		(at 129.54 125.73 0)
+		(at 130.81 107.95 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -3973,7 +3904,7 @@
 	)
 	(text "Use a 1*8 pin connector for the gyro,\nPin order is on the back of the board! \nNOTE: Look up: double sided socket"
 		(exclude_from_sim no)
-		(at 147.32 132.588 0)
+		(at 148.59 114.808 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4002,6 +3933,16 @@
 			(justify left)
 		)
 		(uuid "65a7c4cd-c796-4a1c-b9fb-cfed6e2d9169")
+	)
+	(text "P-Channel MOSFET"
+		(exclude_from_sim no)
+		(at 92.71 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "6f2a1b82-9ac0-4244-8341-d88a4baf86e2")
 	)
 	(text "H-Bridge"
 		(exclude_from_sim no)
@@ -4056,7 +3997,7 @@
 	)
 	(text "Note: The notes here are for a general outline and hints, they are by no means comprehensive!\nCheck our google docs for updates and tips and link to documentation!"
 		(exclude_from_sim no)
-		(at 21.844 23.622 0)
+		(at 20.32 25.4 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4146,18 +4087,6 @@
 			(justify left)
 		)
 		(uuid "bfbd6434-b2a9-451d-9d62-bcc9fc63095b")
-	)
-	(text "Check:\nMOSFET is it the part? \nButton/switch footprints\nMounting holes footprint?\nLED footprint?"
-		(exclude_from_sim no)
-		(at 254 247.65 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-		)
-		(uuid "cefb08a2-d5d6-435d-95f0-343083b20f1e")
 	)
 	(text "3. Add Mounting holes as needed for the motors!\nFor mounting holes, use M2! \n(Standard size, stands for 2mm diameter screw holes)\nThere are KiCAD footprints for M2, you can \"place component\" in the schematic."
 		(exclude_from_sim no)
@@ -4269,7 +4198,7 @@
 		(uuid "3df6ad17-a705-4b03-a1b9-e99510dd2836")
 	)
 	(junction
-		(at 137.16 68.58)
+		(at 143.51 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4e61439a-ba61-408a-a479-48ab0a14b1b6")
@@ -4299,32 +4228,46 @@
 		(uuid "aa1f26b4-1015-4b5c-90c3-452564e606de")
 	)
 	(junction
-		(at 38.1 118.11)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cff3d186-4402-4b46-b6bc-1d609c77d9ef")
-	)
-	(junction
 		(at 74.93 118.11)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d0a0b000-6d4d-494c-a1bf-50090490c6c6")
 	)
 	(no_connect
-		(at 163.83 156.21)
+		(at 156.21 60.96)
+		(uuid "0a6de43e-d4ea-4731-a206-1c3777c941fc")
+	)
+	(no_connect
+		(at 156.21 71.12)
+		(uuid "18da849d-eb43-4ef3-96d8-5f72b1b0a4a6")
+	)
+	(no_connect
+		(at 165.1 138.43)
 		(uuid "36fadd21-6c6b-44c7-ab60-8e192d1e6458")
+	)
+	(no_connect
+		(at 181.61 50.8)
+		(uuid "3a21d0dc-1a9a-4d5f-befc-508a8e383a18")
 	)
 	(no_connect
 		(at 255.27 147.32)
 		(uuid "3a3e364d-94c2-464b-a173-1504417e5c2d")
 	)
 	(no_connect
-		(at 163.83 153.67)
+		(at 165.1 135.89)
 		(uuid "49deb63c-8c5c-49c3-8b3d-e5767db4d2f0")
 	)
 	(no_connect
-		(at 163.83 161.29)
+		(at 82.55 81.28)
+		(uuid "793b4ce0-0793-45bf-af3a-55de75209e31")
+	)
+	(no_connect
+		(at 165.1 143.51)
 		(uuid "c58032d4-deda-4a3c-8951-d345f3a8671f")
+	)
+	(no_connect
+		(at 156.21 73.66)
+		(uuid "e6ea6f0c-7f81-45f8-a384-def725f4a6c8")
 	)
 	(wire
 		(pts
@@ -4338,23 +4281,13 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 143.51) (xy 163.83 143.51)
+			(xy 156.21 125.73) (xy 165.1 125.73)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "04186e8d-7294-4bab-bdf5-253bb1af8d67")
-	)
-	(wire
-		(pts
-			(xy 129.54 68.58) (xy 137.16 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "08667b86-5329-4f8b-a71f-d913c79b3cfd")
 	)
 	(wire
 		(pts
@@ -4448,7 +4381,7 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 68.58) (xy 156.21 68.58)
+			(xy 143.51 68.58) (xy 156.21 68.58)
 		)
 		(stroke
 			(width 0)
@@ -4498,7 +4431,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 118.11) (xy 45.72 118.11)
+			(xy 34.29 118.11) (xy 45.72 118.11)
 		)
 		(stroke
 			(width 0)
@@ -4518,16 +4451,6 @@
 	)
 	(wire
 		(pts
-			(xy 34.29 118.11) (xy 38.1 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3fb2889c-6e7e-4bb8-bd33-a7cb67423282")
-	)
-	(wire
-		(pts
 			(xy 49.53 190.5) (xy 50.8 190.5)
 		)
 		(stroke
@@ -4535,16 +4458,6 @@
 			(type default)
 		)
 		(uuid "40120099-82b8-4b3f-a48a-9d863878ff32")
-	)
-	(wire
-		(pts
-			(xy 129.54 78.74) (xy 129.54 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "40442ca7-6609-495d-be95-92e58e63c6d6")
 	)
 	(wire
 		(pts
@@ -4588,7 +4501,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 158.75) (xy 163.83 158.75)
+			(xy 156.21 140.97) (xy 165.1 140.97)
 		)
 		(stroke
 			(width 0)
@@ -4625,16 +4538,6 @@
 			(type default)
 		)
 		(uuid "659b4b5c-2c2e-49f4-a58d-806918f1a88c")
-	)
-	(wire
-		(pts
-			(xy 38.1 111.76) (xy 38.1 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "670d5986-8514-405e-bb2b-8f2329511a39")
 	)
 	(wire
 		(pts
@@ -4888,7 +4791,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 146.05) (xy 163.83 146.05)
+			(xy 156.21 128.27) (xy 165.1 128.27)
 		)
 		(stroke
 			(width 0)
@@ -4925,6 +4828,16 @@
 			(type default)
 		)
 		(uuid "b4d01f4f-c8c6-4bd5-926d-a9c3e3b4d0b1")
+	)
+	(wire
+		(pts
+			(xy 140.97 68.58) (xy 143.51 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5872e27-4e63-4849-91cc-3c5f346d93db")
 	)
 	(wire
 		(pts
@@ -5107,7 +5020,7 @@
 		(uuid "1d99a8da-17e0-4bf0-8775-560ca6d96f00")
 	)
 	(label "SDA"
-		(at 163.83 148.59 180)
+		(at 165.1 130.81 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5266,16 +5179,6 @@
 		)
 		(uuid "7d7b228b-6d8c-4529-b5cf-b04e9166ea0e")
 	)
-	(label "VBat."
-		(at 38.1 111.76 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify bottom)
-		)
-		(uuid "826a2d8e-a165-49ae-992d-3436b6a43402")
-	)
 	(label "Encode_RB"
 		(at 186.69 55.88 0)
 		(effects
@@ -5347,7 +5250,7 @@
 		(uuid "b1981c1a-7497-4c16-9b83-0b1204bb92a8")
 	)
 	(label "SCL"
-		(at 163.83 151.13 180)
+		(at 165.1 133.35 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5496,15 +5399,29 @@
 		)
 		(uuid "fe0b0492-f5f4-46ee-812e-2302972ab1a7")
 	)
-	(label "VBat."
-		(at 129.54 78.74 0)
+	(global_label "7.4V"
+		(shape input)
+		(at 133.35 68.58 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify top)
+			(justify right)
 		)
-		(uuid "feee379e-f100-4515-a469-3bce6d81b52d")
+		(uuid "2af6cbd1-431b-4230-b8fe-12af00ec186a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 126.2524 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 	)
 	(global_label "7.4V"
 		(shape output)
@@ -5875,7 +5792,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 137.16 76.2 0)
+		(at 143.51 76.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5886,7 +5803,7 @@
 		(fields_autoplaced yes)
 		(uuid "122cf1a5-2367-42d5-a651-bbcb1622325f")
 		(property "Reference" "#PWR037"
-			(at 137.16 82.55 0)
+			(at 143.51 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5897,7 +5814,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 137.16 81.06 0)
+			(at 143.51 81.06 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5907,7 +5824,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 137.16 76.2 0)
+			(at 143.51 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5918,7 +5835,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 137.16 76.2 0)
+			(at 143.51 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5929,7 +5846,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 137.16 76.2 0)
+			(at 143.51 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5985,7 +5902,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_1.00mm:PinHeader_1x01_P1.00mm_Vertical"
+		(property "Footprint" "micromouse:TestPoint_THTPad_D2.0mm_Drill1.0mm"
 			(at 332.74 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -6058,82 +5975,6 @@
 			(project "micromouse-pcb"
 				(path "/6bab3514-b9e6-4652-bd2e-edc57bdbde3d"
 					(reference "TP3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 297.18 78.74 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "153beeb5-e124-4f81-9ad7-48f0e8825ac5")
-		(property "Reference" "H7"
-			(at 299.72 77.4699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MountingHole"
-			(at 299.72 80.0099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
-			(at 297.18 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 297.18 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Mounting Hole without connection"
-			(at 297.18 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "micromouse-pcb"
-				(path "/6bab3514-b9e6-4652-bd2e-edc57bdbde3d"
-					(reference "H7")
 					(unit 1)
 				)
 			)
@@ -6366,7 +6207,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
 			(at 237.49 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -6389,6 +6230,39 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
+			(at 237.49 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer P/N" ""
+			(at 237.49 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor" ""
+			(at 237.49 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor P/N" ""
 			(at 237.49 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -6442,7 +6316,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
 			(at 256.54 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -6465,6 +6339,39 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
+			(at 256.54 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer P/N" ""
+			(at 256.54 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor" ""
+			(at 256.54 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor P/N" ""
 			(at 256.54 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -6518,7 +6425,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+		(property "Footprint" "micromouse:TestPoint_THTPad_D2.0mm_Drill1.0mm"
 			(at 332.74 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -6901,7 +6808,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+		(property "Footprint" "micromouse:TestPoint_THTPad_D2.0mm_Drill1.0mm"
 			(at 312.42 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -6981,7 +6888,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 154.94 146.05 0)
+		(at 156.21 128.27 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6992,7 +6899,7 @@
 		(fields_autoplaced yes)
 		(uuid "2c2cd709-3a2b-40cc-95ab-63d58eecb98b")
 		(property "Reference" "#PWR010"
-			(at 154.94 152.4 0)
+			(at 156.21 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7003,7 +6910,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 154.94 151.13 0)
+			(at 156.21 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7013,7 +6920,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 154.94 146.05 0)
+			(at 156.21 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7024,7 +6931,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 154.94 146.05 0)
+			(at 156.21 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7035,7 +6942,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 154.94 146.05 0)
+			(at 156.21 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7091,7 +6998,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical"
 			(at 307.34 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -7723,100 +7630,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Switch:SW_DPDT_x2")
-		(at 80.01 76.2 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4f70076d-fe8f-47d8-b473-77d748a2a3cc")
-		(property "Reference" "SW1"
-			(at 85.09 74.9299 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SW_DPDT_x2"
-			(at 85.09 77.4699 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Button_Switch_SMD:Nidec_Copal_CAS-120A"
-			(at 80.01 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 80.01 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Switch, dual pole double throw, separate symbols"
-			(at 80.01 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "4"
-			(uuid "3f08ef7d-4dbc-4c18-8d55-037af58cb579")
-		)
-		(pin "6"
-			(uuid "ff98d957-bc82-4b10-a38c-99543b783b4b")
-		)
-		(pin "3"
-			(uuid "d4c1f161-9f16-401d-938f-82d4df9320b2")
-		)
-		(pin "1"
-			(uuid "0f71ab64-84b5-4895-88f4-1b90c83d77e6")
-		)
-		(pin "5"
-			(uuid "b2dee45f-1762-4216-b072-b9b88b6b2433")
-		)
-		(pin "2"
-			(uuid "f71c9be9-6276-460b-99a9-5d4646559d5c")
-		)
-		(instances
-			(project "micromouse-pcb"
-				(path "/6bab3514-b9e6-4652-bd2e-edc57bdbde3d"
-					(reference "SW1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 302.26 45.72 0)
 		(unit 1)
@@ -7927,7 +7740,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical"
 			(at 325.12 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -8054,7 +7867,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
 			(at 237.49 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -8077,6 +7890,39 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
+			(at 237.49 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer P/N" ""
+			(at 237.49 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor" ""
+			(at 237.49 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor P/N" ""
 			(at 237.49 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -8208,7 +8054,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
 			(at 86.36 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -8252,6 +8098,39 @@
 				)
 			)
 		)
+		(property "Manufacturer P/N" ""
+			(at 86.36 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor" ""
+			(at 86.36 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor P/N" ""
+			(at 86.36 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "20fa0f36-f797-49bf-bacd-1d8f7d27ae27")
 		)
@@ -8269,7 +8148,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_US")
-		(at 137.16 72.39 0)
+		(at 143.51 72.39 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8279,7 +8158,7 @@
 		(dnp no)
 		(uuid "69f2e13b-4c64-46c9-9801-7924fc3738b1")
 		(property "Reference" "R17"
-			(at 138.43 71.12 0)
+			(at 144.78 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8290,7 +8169,7 @@
 			)
 		)
 		(property "Value" "1M"
-			(at 138.43 73.66 0)
+			(at 144.78 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8301,7 +8180,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 138.176 72.644 90)
+			(at 144.526 72.644 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8312,7 +8191,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 137.16 72.39 0)
+			(at 143.51 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8323,7 +8202,7 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
-			(at 137.16 72.39 0)
+			(at 143.51 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8334,7 +8213,7 @@
 			)
 		)
 		(property "Manufacturer P/N" ""
-			(at 137.16 72.39 0)
+			(at 143.51 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8345,7 +8224,7 @@
 			)
 		)
 		(property "Vendor" ""
-			(at 137.16 72.39 0)
+			(at 143.51 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8356,7 +8235,7 @@
 			)
 		)
 		(property "Vendor P/N" ""
-			(at 137.16 72.39 0)
+			(at 143.51 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8383,7 +8262,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 154.94 143.51 0)
+		(at 156.21 125.73 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8394,7 +8273,7 @@
 		(fields_autoplaced yes)
 		(uuid "6d6b6de3-b75d-43c8-8efa-c3b3bf3caa38")
 		(property "Reference" "#PWR022"
-			(at 154.94 147.32 0)
+			(at 156.21 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8405,7 +8284,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 154.94 138.43 0)
+			(at 156.21 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8415,7 +8294,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 154.94 143.51 0)
+			(at 156.21 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8426,7 +8305,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 154.94 143.51 0)
+			(at 156.21 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8437,7 +8316,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 154.94 143.51 0)
+			(at 156.21 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8493,7 +8372,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical"
 			(at 260.35 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -8620,7 +8499,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
 			(at 276.86 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -8643,6 +8522,39 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
+			(at 276.86 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer P/N" ""
+			(at 276.86 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor" ""
+			(at 276.86 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor P/N" ""
 			(at 276.86 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -8696,7 +8608,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:WDFN-10-1EP_3x3mm_P0.5mm_EP1.8x2.5mm"
+		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm"
 			(at 255.27 210.82 0)
 			(hide yes)
 			(show_name no)
@@ -8729,6 +8641,39 @@
 				)
 			)
 		)
+		(property "Manufacturer P/N" ""
+			(at 250.19 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor" ""
+			(at 250.19 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor P/N" ""
+			(at 250.19 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "bdd15deb-fb42-4a57-9605-479f68c73719")
 		)
@@ -8746,7 +8691,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 154.94 158.75 0)
+		(at 156.21 140.97 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8757,7 +8702,7 @@
 		(fields_autoplaced yes)
 		(uuid "80e648d4-47af-4a2e-8054-b8bff41187a9")
 		(property "Reference" "#PWR011"
-			(at 154.94 165.1 0)
+			(at 156.21 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8768,7 +8713,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 154.94 163.83 0)
+			(at 156.21 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8778,7 +8723,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 154.94 158.75 0)
+			(at 156.21 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8789,7 +8734,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 154.94 158.75 0)
+			(at 156.21 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8800,7 +8745,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 154.94 158.75 0)
+			(at 156.21 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8854,7 +8799,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TEENSY_4.0:TEENSY_SHORT"
+		(property "Footprint" "micromouse:TEENSY_SHORT"
 			(at 158.75 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -8984,6 +8929,39 @@
 				(justify bottom)
 			)
 		)
+		(property "Manufacturer P/N" ""
+			(at 158.75 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor" ""
+			(at 158.75 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor P/N" ""
+			(at 158.75 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "D0"
 			(uuid "ed2ce7da-4a53-4b11-bb66-6d14be4a21f7")
 		)
@@ -9079,7 +9057,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_US")
-		(at 129.54 72.39 0)
+		(at 137.16 68.58 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9089,7 +9067,7 @@
 		(dnp no)
 		(uuid "841516ff-8b27-4ce7-958c-be0f991531ec")
 		(property "Reference" "R16"
-			(at 130.81 71.12 0)
+			(at 138.43 71.12 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9100,7 +9078,7 @@
 			)
 		)
 		(property "Value" "2M"
-			(at 130.81 73.66 0)
+			(at 138.43 73.66 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9111,7 +9089,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 130.556 72.644 90)
+			(at 137.414 67.564 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9122,7 +9100,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 129.54 72.39 0)
+			(at 137.16 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9133,7 +9111,7 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
-			(at 129.54 72.39 0)
+			(at 137.16 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9144,7 +9122,7 @@
 			)
 		)
 		(property "Manufacturer P/N" ""
-			(at 129.54 72.39 0)
+			(at 137.16 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9155,7 +9133,7 @@
 			)
 		)
 		(property "Vendor" ""
-			(at 129.54 72.39 0)
+			(at 137.16 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9166,7 +9144,7 @@
 			)
 		)
 		(property "Vendor P/N" ""
-			(at 129.54 72.39 0)
+			(at 137.16 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9301,7 +9279,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical"
 			(at 44.704 53.34 90)
 			(hide yes)
 			(show_name no)
@@ -9334,6 +9312,39 @@
 				)
 			)
 		)
+		(property "Manufacturer P/N" ""
+			(at 43.18 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor" ""
+			(at 43.18 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor P/N" ""
+			(at 43.18 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7629dd60-5596-4d5f-bfe7-694da0f7834e")
 		)
@@ -9351,7 +9362,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x08_Pin")
-		(at 168.91 153.67 180)
+		(at 170.18 135.89 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9362,7 +9373,7 @@
 		(fields_autoplaced yes)
 		(uuid "8a283fcd-b02d-40a9-9fea-e1601ddea91c")
 		(property "Reference" "J5"
-			(at 170.18 151.1299 0)
+			(at 171.45 133.3499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9373,7 +9384,7 @@
 			)
 		)
 		(property "Value" "Conn_01x08_Pin"
-			(at 170.18 153.6699 0)
+			(at 171.45 135.8899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9384,7 +9395,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical"
-			(at 168.91 153.67 0)
+			(at 170.18 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9395,7 +9406,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 168.91 153.67 0)
+			(at 170.18 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9406,7 +9417,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x08, script generated"
-			(at 168.91 153.67 0)
+			(at 170.18 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9417,7 +9428,7 @@
 			)
 		)
 		(property "Manufacturer P/N" ""
-			(at 168.91 153.67 0)
+			(at 170.18 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9428,7 +9439,7 @@
 			)
 		)
 		(property "Vendor" ""
-			(at 168.91 153.67 0)
+			(at 170.18 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9439,7 +9450,7 @@
 			)
 		)
 		(property "Vendor P/N" ""
-			(at 168.91 153.67 0)
+			(at 170.18 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9516,7 +9527,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
 			(at 276.86 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -9539,6 +9550,39 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
+			(at 276.86 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer P/N" ""
+			(at 276.86 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor" ""
+			(at 276.86 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor P/N" ""
 			(at 276.86 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -9788,7 +9832,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical"
 			(at 269.24 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -10105,6 +10149,39 @@
 				)
 			)
 		)
+		(property "Manufacturer P/N" ""
+			(at 80.01 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor" ""
+			(at 80.01 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor P/N" ""
+			(at 80.01 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "94fd7de4-cf62-424c-aaeb-e5ea1332f069")
 		)
@@ -10196,6 +10273,124 @@
 			(project "micromouse-pcb"
 				(path "/6bab3514-b9e6-4652-bd2e-edc57bdbde3d"
 					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_SPDT")
+		(at 80.01 76.2 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b39fb019-edff-41c2-a512-8346ce1fcd88")
+		(property "Reference" "SW1"
+			(at 85.09 74.9299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SW_SPDT"
+			(at 85.09 77.4699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+			(at 80.01 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 72.39 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Switch, single pole double throw"
+			(at 80.01 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer P/N" ""
+			(at 80.01 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor" ""
+			(at 80.01 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor P/N" ""
+			(at 80.01 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "00c4f369-3fb0-4cb9-af3d-ccc393060b48")
+		)
+		(pin "3"
+			(uuid "8c045a24-43da-427c-98ac-31ffc931b26a")
+		)
+		(pin "2"
+			(uuid "5f0772e3-48ba-4f9d-b984-8ebd4ca02254")
+		)
+		(instances
+			(project "micromouse-pcb"
+				(path "/6bab3514-b9e6-4652-bd2e-edc57bdbde3d"
+					(reference "SW1")
 					(unit 1)
 				)
 			)
@@ -10391,7 +10586,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
 			(at 256.5047 78.8 0)
 			(hide yes)
 			(show_name no)
@@ -10414,6 +10609,39 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
+			(at 256.5047 78.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer P/N" ""
+			(at 256.5047 78.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor" ""
+			(at 256.5047 78.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Vendor P/N" ""
 			(at 256.5047 78.8 0)
 			(hide yes)
 			(show_name no)
@@ -10701,7 +10929,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+		(property "Footprint" "micromouse:TestPoint_THTPad_D2.0mm_Drill1.0mm"
 			(at 312.42 204.47 0)
 			(hide yes)
 			(show_name no)

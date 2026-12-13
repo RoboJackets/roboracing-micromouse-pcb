@@ -9,4 +9,7 @@
 	(lib (name "TEENSY_4.0") (type "KiCad") (uri "${KIPRJMOD}/libraries/TEENSY_4.0") (options "") (descr "Teensy 4.0 footprints"))
 	(lib (name "TEFT4300") (type "KiCad") (uri "${KIPRJMOD}/libraries/TEFT4300") (options "") (descr "TEFT4300 footprint"))
 	(lib (name "L7805CV") (type "KiCad") (uri "${KIPRJMOD}/libraries/L7805CV") (options "") (descr ""))
+	(lib (name "EG1215AA") (type "KiCad") (uri "C:/Users/Elija/OneDrive/Documents/GitHub/roboracing-micromouse-pcb/EG1215AA") (options "") (descr ""))
+	(lib (name "BS170") (type "KiCad") (uri "C:/Users/Elija/OneDrive/Documents/GitHub/roboracing-micromouse-pcb/BS170") (options "") (descr ""))
+	(lib (name "AO3400A") (type "KiCad") (uri "C:/Users/Elija/OneDrive/Documents/GitHub/roboracing-micromouse-pcb/AO3400A") (options "") (descr ""))
 )
