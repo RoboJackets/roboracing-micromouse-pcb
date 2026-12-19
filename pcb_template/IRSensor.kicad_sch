@@ -1098,8 +1098,9 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "micromouse-symbols:BS170"
+		(symbol "Transistor_FET:AO3400A"
 			(pin_names
+				(offset 0)
 				(hide yes)
 			)
 			(exclude_from_sim no)
@@ -1118,7 +1119,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "BS170"
+			(property "Value" "AO3400A"
 				(at 5.08 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1129,7 +1130,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
 				(at 5.08 -1.905 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1142,7 +1143,7 @@
 					(justify left)
 				)
 			)
-			(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BS170-D.PDF"
+			(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf"
 				(at 5.08 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1154,7 +1155,7 @@
 					(justify left)
 				)
 			)
-			(property "Description" "0.5A Id, 60V Vds, N-Channel MOSFET, TO-92"
+			(property "Description" "30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1176,7 +1177,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "TO?92*"
+			(property "ki_fp_filters" "SOT?23*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1187,7 +1188,7 @@
 					)
 				)
 			)
-			(symbol "BS170_0_1"
+			(symbol "AO3400A_0_1"
 				(polyline
 					(pts
 						(xy 0.254 1.905) (xy 0.254 -1.905)
@@ -1331,7 +1332,7 @@
 				)
 				(polyline
 					(pts
-						(xy 2.794 0.508) (xy 2.921 0.381) (xy 3.683 0.381) (xy 3.81 0.254)
+						(xy 2.921 0.381) (xy 3.683 0.381)
 					)
 					(stroke
 						(width 0)
@@ -1354,11 +1355,11 @@
 					)
 				)
 			)
-			(symbol "BS170_1_1"
-				(pin passive line
-					(at 2.54 5.08 270)
+			(symbol "AO3400A_1_1"
+				(pin input line
+					(at -5.08 0 0)
 					(length 2.54)
-					(name "D"
+					(name "G"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1373,10 +1374,10 @@
 						)
 					)
 				)
-				(pin input line
-					(at -5.08 0 0)
+				(pin passive line
+					(at 2.54 -5.08 90)
 					(length 2.54)
-					(name "G"
+					(name "S"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1392,9 +1393,9 @@
 					)
 				)
 				(pin passive line
-					(at 2.54 -5.08 90)
+					(at 2.54 5.08 270)
 					(length 2.54)
-					(name "S"
+					(name "D"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2151,7 +2152,7 @@
 		)
 	)
 	(symbol
-		(lib_id "micromouse-symbols:BS170")
+		(lib_id "Transistor_FET:AO3400A")
 		(at 124.46 118.11 0)
 		(unit 1)
 		(body_style 1)
@@ -2161,8 +2162,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "4406fd85-3b09-4c44-ac8b-db4d2b852012")
-		(property "Reference" "Q2"
+		(uuid "762ef8b2-88c0-4a5d-b746-ec7889393f9f")
+		(property "Reference" "Q10"
 			(at 130.81 116.8399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2173,7 +2174,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BS170"
+		(property "Value" "AO3400A"
 			(at 130.81 119.3799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2184,7 +2185,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
 			(at 129.54 120.015 0)
 			(hide yes)
 			(show_name no)
@@ -2197,7 +2198,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BS170-D.PDF"
+		(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf"
 			(at 129.54 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -2209,7 +2210,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "0.5A Id, 60V Vds, N-Channel MOSFET, TO-92"
+		(property "Description" "30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23"
 			(at 124.46 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -2220,31 +2221,31 @@
 				)
 			)
 		)
-		(pin "2"
-			(uuid "625830a7-59de-43bd-8663-68f3a9c22171")
+		(pin "1"
+			(uuid "9536c5ed-d6c7-4ba5-9717-e632119bd410")
 		)
 		(pin "3"
-			(uuid "b6eeb79c-26c8-4109-ab39-758f3910dd3a")
+			(uuid "a0b46089-5b2f-4f04-8415-df3867830963")
 		)
-		(pin "1"
-			(uuid "1fd91ecf-bc3b-4aef-be14-61a0ca974c03")
+		(pin "2"
+			(uuid "a376d0d8-0615-4da9-891a-6ebe7c96017f")
 		)
 		(instances
 			(project "micromouse-pcb"
 				(path "/6bab3514-b9e6-4652-bd2e-edc57bdbde3d/37de3d61-9799-42d4-b9e9-1f80d0e32e4f"
-					(reference "Q8")
+					(reference "Q13")
 					(unit 1)
 				)
 				(path "/6bab3514-b9e6-4652-bd2e-edc57bdbde3d/85af73a2-07dc-4706-83bf-88dbda1d38ae"
-					(reference "Q6")
+					(reference "Q12")
 					(unit 1)
 				)
 				(path "/6bab3514-b9e6-4652-bd2e-edc57bdbde3d/b29d6966-c029-436f-8ec6-b6ed59694914"
-					(reference "Q4")
+					(reference "Q11")
 					(unit 1)
 				)
 				(path "/6bab3514-b9e6-4652-bd2e-edc57bdbde3d/e3ee8be2-0136-4490-8c5d-3728c3d90605"
-					(reference "Q2")
+					(reference "Q10")
 					(unit 1)
 				)
 			)
@@ -2374,7 +2375,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 151.384 116.586 90)
 			(hide yes)
 			(show_name no)
@@ -2558,7 +2559,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 128.016 109.474 90)
 			(hide yes)
 			(show_name no)
@@ -2650,7 +2651,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 112.014 117.094 90)
 			(hide yes)
 			(show_name no)

@@ -659,6 +659,14 @@
       "version": 1
     },
     "net_format_name": "",
+    "ngspice": {
+      "fix_include_paths": true,
+      "meta": {
+        "version": 0
+      },
+      "model_mode": 4,
+      "workbook_filename": ""
+    },
     "page_layout_descr_file": "",
     "plot_directory": "",
     "reuse_designators": true,
@@ -678,7 +686,7 @@
         "uuid": "6bab3514-b9e6-4652-bd2e-edc57bdbde3d"
       }
     ],
-    "used_designators": "#FLG1-2,#PWR1-7,#PWR9-13,#PWR15,#PWR17-48,A1,C2-3,C8-10,D1-6,H1-7,IN_SIDE1,J1-2,Motor_One1,Motor_Two1,NT1,OUT_SIDE1,Q2-11,R1,R3-4,R6-20,SW1-2,SW4,SW6,TP1-4,TP6,U1,U4",
+    "used_designators": "#FLG1-3,#PWR1-7,#PWR9-13,#PWR15,#PWR17-48,A1,C2-3,C8-10,D1-6,H1-7,IN_SIDE1,J1-2,Motor_One1,Motor_Two1,NT1,OUT_SIDE1,Q2-13,R1,R3-4,R6-20,SW1-2,SW4,SW6,TP1-4,TP6,U1,U4",
     "variants": []
   },
   "sheets": [
