@@ -6104,6 +6104,12 @@
 		(uuid "de39c8d1-46b9-4432-9316-b6a367dfe2b8")
 	)
 	(junction
+		(at 33.02 238.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e075c8cd-3d66-4f46-ad4b-498f93a16272")
+	)
+	(junction
 		(at 143.51 234.95)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6464,6 +6470,16 @@
 			(type default)
 		)
 		(uuid "3c117cba-9170-4aed-9d56-5af6d0dea88d")
+	)
+	(wire
+		(pts
+			(xy 33.02 238.76) (xy 33.02 246.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e6361b4-bd89-46b8-8de1-781abbf07c63")
 	)
 	(wire
 		(pts
@@ -7097,6 +7113,16 @@
 	)
 	(wire
 		(pts
+			(xy 33.02 236.22) (xy 33.02 238.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bdfaf2a2-3ef6-482b-ab54-829ee2b95b22")
+	)
+	(wire
+		(pts
 			(xy 255.27 140.97) (xy 255.27 157.48)
 		)
 		(stroke
@@ -7294,6 +7320,16 @@
 			(type default)
 		)
 		(uuid "df6036d0-78a6-4d6a-94d9-3fdeedbcbe1d")
+	)
+	(wire
+		(pts
+			(xy 40.64 238.76) (xy 33.02 238.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dfadbb34-57b0-45b6-96ef-f10906c97e35")
 	)
 	(wire
 		(pts
@@ -9274,6 +9310,85 @@
 			(project "micromouse-pcb"
 				(path "/6bab3514-b9e6-4652-bd2e-edc57bdbde3d"
 					(reference "#PWR015")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 40.64 242.57 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "07e645b2-1fd6-46e3-8a30-7f14a0b1e06c")
+		(property "Reference" "C12"
+			(at 38.608 244.856 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "C 100nF"
+			(at 41.402 240.538 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 41.6052 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 40.64 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fdf010d1-7e0a-4e64-8bbe-1add85058bf6")
+		)
+		(pin "2"
+			(uuid "eee63735-4442-4929-8801-91166c9a0f41")
+		)
+		(instances
+			(project "micromouse-pcb"
+				(path "/6bab3514-b9e6-4652-bd2e-edc57bdbde3d"
+					(reference "C12")
 					(unit 1)
 				)
 			)
@@ -13398,7 +13513,7 @@
 		(dnp no)
 		(uuid "7367d39c-aaf0-4cba-8bc4-5dc9957d665c")
 		(property "Reference" "D2"
-			(at 44.45 247.65 0)
+			(at 27.94 243.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14186,7 +14301,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 33.02 246.38 0)
+		(at 33.02 236.22 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14196,7 +14311,7 @@
 		(dnp no)
 		(uuid "892f5d2c-979d-4cf5-b2c7-6edc13a0a200")
 		(property "Reference" "#PWR031"
-			(at 33.02 250.19 0)
+			(at 33.02 240.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14207,7 +14322,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 33.02 242.57 0)
+			(at 33.02 232.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14217,7 +14332,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 33.02 246.38 0)
+			(at 33.02 236.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14228,7 +14343,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 33.02 246.38 0)
+			(at 33.02 236.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14239,7 +14354,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 33.02 246.38 0)
+			(at 33.02 236.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17836,6 +17951,84 @@
 			(project "micromouse-pcb"
 				(path "/6bab3514-b9e6-4652-bd2e-edc57bdbde3d"
 					(reference "D4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 40.64 246.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "eca1282a-34a4-494c-8efe-71ce8bef98a6")
+		(property "Reference" "#PWR062"
+			(at 40.64 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 40.64 251.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 40.64 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 40.64 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5dabcf8c-36fc-4bba-afdb-3b2732e4027a")
+		)
+		(instances
+			(project "micromouse-pcb"
+				(path "/6bab3514-b9e6-4652-bd2e-edc57bdbde3d"
+					(reference "#PWR062")
 					(unit 1)
 				)
 			)
